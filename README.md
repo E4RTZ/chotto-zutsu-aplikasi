@@ -2,6 +2,8 @@
 
 Unduh `ChottoZutsu.apk` (Android) atau `ChottoZutsu-Pasang.exe` (Windows) dari halaman Releases, atau dari https://chotto-zutsu.web.app/#pasang
 
+Panduan bergambar: https://chotto-zutsu.web.app/#pasang
+
 Akun, nilai, dan progres di aplikasi sama dengan di web. Masuk dengan email dan kata sandi yang sama. Aplikasi perlu internet saat pertama kali dibuka.
 
 ## Android: ChottoZutsu.apk
@@ -21,6 +23,8 @@ Perlu Windows 10 atau 11 dengan Chrome atau Edge. Chrome dipakai lebih dulu bila
 
 1. Klik dua kali `ChottoZutsu-Pasang.exe`.
 2. Bila muncul "Windows melindungi PC Anda", klik **Info selengkapnya**, lalu **Tetap jalankan**.
-3. Klik **Selesai**. Ikon Chotto Zutsu ada di Desktop dan menu Start.
+3. Pemasang bertanya apakah Anda yakin. Klik **Lanjut**.
+4. Folder pemasangannya sudah terisi. Klik **Pasang**, atau **Pilih folder** bila ingin tempat lain.
+5. Klik **Selesai**. Ikon Chotto Zutsu ada di Desktop dan menu Start.
 
 Untuk menghapus: Setelan > Aplikasi > Chotto Zutsu > Copot pemasangan.
